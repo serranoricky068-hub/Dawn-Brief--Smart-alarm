@@ -1,0 +1,6 @@
+{
+  "name": "DawnBrief - Smart Morning Alarm",
+  "description": "Smart alarm clock that wakes you with an executive briefing of the day's weather, Google Calendar schedule, and morning commute traffic updates.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
